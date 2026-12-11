@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - GreenLeaf</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-kontak">
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="index.html" class="logo">Green<span>Leaf.</span></a>
+
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="produk.html">Produk</a>
+            <a href="perawatan.html">Perawatan</a>
+            <a href="video.html">Video</a>
+            <a href="audio.html">Audio</a>
+            <a href="tentang.html">Tentang</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact section" id="kontak">
+            <div class="section-heading">
+                <p class="eyebrow">Hubungi Kami</p>
+                <h1>Siap Menambah Koleksi Tanamanmu?</h1>
+                <p>Temukan bunga dan tanaman hias untuk mempercantik ruanganmu.</p>
+            </div>
+
+            <form class="form-card" id="contactForm" novalidate>
+                <label for="nama">Nama</label>
+                <input type="text" id="nama" name="nama" placeholder="Nama lengkap">
+                <small class="error" id="errNama"></small>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="nama@email.com">
+                <small class="error" id="errEmail"></small>
+
+                <label for="tanaman">Tanaman yang diminati</label>
+                <select id="tanaman" name="tanaman"></select>
+
+                <label for="pesan">Pesan</label>
+                <textarea id="pesan" name="pesan" rows="5" maxlength="300" placeholder="Tulis pertanyaan atau pesananmu"></textarea>
+                <small class="counter"><span id="charCount">0</span>/300</small>
+                <small class="error" id="errPesan"></small>
+
+                <button class="btn" type="submit">Kirim Pesan</button>
+                <p class="form-result" id="formResult" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; <span id="year">2026</span> GreenLeaf. Tugas Project Pemrograman Web 1.</p>
+    </footer>
+
+    <button class="to-top" id="toTop" aria-label="Kembali ke atas">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>

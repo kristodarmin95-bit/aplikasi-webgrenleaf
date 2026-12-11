@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produk - GreenLeaf</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-produk">
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="index.html" class="logo">Green<span>Leaf.</span></a>
+
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="produk.html">Produk</a>
+            <a href="perawatan.html">Perawatan</a>
+            <a href="video.html">Video</a>
+            <a href="audio.html">Audio</a>
+            <a href="tentang.html">Tentang</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="products section" id="produk">
+            <div class="section-heading">
+                <p class="eyebrow">Koleksi Pilihan</p>
+                <h1>Tanaman Favorit</h1>
+                <p>Pilih tanaman yang cocok untuk mempercantik ruanganmu.</p>
+            </div>
+
+            <div class="toolbar">
+                <input type="search" id="searchInput" placeholder="Cari tanaman..." aria-label="Cari tanaman">
+                <div class="filters" id="filters">
+                    <button class="chip active" data-filter="semua">Semua</button>
+                    <button class="chip" data-filter="Bunga">Bunga</button>
+                    <button class="chip" data-filter="Kaktus">Kaktus</button>
+                    <button class="chip" data-filter="Mini">Mini</button>
+                </div>
+                <select id="sortSelect" aria-label="Urutkan">
+                    <option value="default">Urutkan</option>
+                    <option value="az">Nama A-Z</option>
+                    <option value="za">Nama Z-A</option>
+                </select>
+            </div>
+
+            <p class="result-info" id="resultInfo"></p>
+            <div class="product-grid" id="productGrid"></div>
+            <p class="empty-msg" id="emptyMsg" hidden>Tanaman tidak ditemukan. Coba kata kunci atau kategori lain.</p>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; <span id="year">2026</span> GreenLeaf. Tugas Project Pemrograman Web 1.</p>
+    </footer>
+
+    <button class="to-top" id="toTop" aria-label="Kembali ke atas">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>

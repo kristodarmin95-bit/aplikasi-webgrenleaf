@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perawatan - GreenLeaf</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-perawatan">
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="index.html" class="logo">Green<span>Leaf.</span></a>
+
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="produk.html">Produk</a>
+            <a href="perawatan.html">Perawatan</a>
+            <a href="video.html">Video</a>
+            <a href="audio.html">Audio</a>
+            <a href="tentang.html">Tentang</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="care section" id="perawatan">
+            <div class="section-heading">
+                <p class="eyebrow">Tips Hijau</p>
+                <h1>Cara Merawat Tanaman</h1>
+                <p>Perawatan sederhana untuk menjaga tanaman tetap sehat.</p>
+            </div>
+
+            <div class="care-grid">
+                <article class="care-card">
+                    <div class="care-icon">☀️</div>
+                    <h3>Cahaya yang Cukup</h3>
+                    <p>Sesuaikan kebutuhan cahaya dengan jenis tanaman.</p>
+                </article>
+                <article class="care-card">
+                    <div class="care-icon">💧</div>
+                    <h3>Penyiraman</h3>
+                    <p>Siram sesuai kebutuhan dan hindari tanah terlalu basah.</p>
+                </article>
+                <article class="care-card">
+                    <div class="care-icon">🌱</div>
+                    <h3>Media Tanam</h3>
+                    <p>Gunakan media tanam yang sesuai agar akar tumbuh baik.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-heading">
+                <h2>Panduan per Tanaman</h2>
+                <p>Klik nama tanaman untuk melihat cara merawatnya.</p>
+            </div>
+            <div class="accordion" id="accordion"></div>
+        </section>
+
+        <section class="section reminder-section">
+            <div class="section-heading">
+                <h2>Pengingat Penyiraman</h2>
+                <p>Hitung kapan tanamanmu perlu disiram lagi.</p>
+            </div>
+            <div class="form-card">
+                <label for="plantSelect">Jenis tanaman</label>
+                <select id="plantSelect"></select>
+
+                <label for="lastWatered">Terakhir disiram</label>
+                <input type="date" id="lastWatered">
+
+                <button class="btn" id="calcWater" type="button">Hitung Jadwal</button>
+                <p class="form-result" id="waterResult" aria-live="polite"></p>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; <span id="year">2026</span> GreenLeaf. Tugas Project Pemrograman Web 1.</p>
+    </footer>
+
+    <button class="to-top" id="toTop" aria-label="Kembali ke atas">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>

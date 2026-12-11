@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video - GreenLeaf</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-video">
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="index.html" class="logo">Green<span>Leaf.</span></a>
+
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="produk.html">Produk</a>
+            <a href="perawatan.html">Perawatan</a>
+            <a href="video.html">Video</a>
+            <a href="audio.html">Audio</a>
+            <a href="tentang.html">Tentang</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="video-section section" id="video">
+            <div class="section-heading">
+                <p class="eyebrow">Kenali GreenLeaf</p>
+                <h1>Video GreenLeaf</h1>
+                <p>Simak video berikut untuk melihat koleksi dan suasana GreenLeaf.</p>
+            </div>
+            <div class="video-container">
+                <video id="gvideo" controls preload="metadata" playsinline>
+                    <source src="greenleaf-video.mp4" type="video/mp4">
+                    Browser Anda tidak mendukung pemutar video.
+                </video>
+            </div>
+
+            <div class="video-controls">
+                <button class="btn" id="playPause" type="button">▶ Putar</button>
+                <div class="filters" id="speedBtns">
+                    <button class="chip" data-speed="0.5">0.5x</button>
+                    <button class="chip active" data-speed="1">1x</button>
+                    <button class="chip" data-speed="1.5">1.5x</button>
+                    <button class="chip" data-speed="2">2x</button>
+                </div>
+                <label class="check"><input type="checkbox" id="loopToggle"> Ulangi video</label>
+            </div>
+            <p class="video-status" id="videoStatus" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; <span id="year">2026</span> GreenLeaf. Tugas Project Pemrograman Web 1.</p>
+    </footer>
+
+    <button class="to-top" id="toTop" aria-label="Kembali ke atas">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>

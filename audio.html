@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio - GreenLeaf</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-audio">
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="index.html" class="logo">Green<span>Leaf.</span></a>
+
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="produk.html">Produk</a>
+            <a href="perawatan.html">Perawatan</a>
+            <a href="video.html">Video</a>
+            <a href="audio.html">Audio</a>
+            <a href="tentang.html">Tentang</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="audio-section section" id="audio">
+            <div class="section-heading">
+                <p class="eyebrow">Dengarkan</p>
+                <h1>Audio GreenLeaf</h1>
+                <p>Dengarkan suara dari video GreenLeaf kapan saja, tanpa perlu menonton.</p>
+            </div>
+
+            <div class="audio-player">
+                <audio id="gaudio" preload="metadata">
+                    <source src="greenleaf-audio.mp3" type="audio/mpeg">
+                    Browser Anda tidak mendukung pemutar audio.
+                </audio>
+
+                <div class="audio-title">
+                    <div class="care-icon">🎧</div>
+                    <div>
+                        <strong>Suasana GreenLeaf</strong><br>
+                        <small>Audio dari video GreenLeaf</small>
+                    </div>
+                </div>
+
+                <input type="range" id="seekBar" min="0" max="100" value="0" step="0.1" aria-label="Posisi audio">
+                <div class="audio-time"><span id="curTime">0:00</span><span id="durTime">0:00</span></div>
+
+                <div class="audio-buttons">
+                    <button class="chip" id="back5" type="button">⏪ 5 detik</button>
+                    <button class="btn" id="audioPlay" type="button">▶ Putar</button>
+                    <button class="chip" id="fwd5" type="button">5 detik ⏩</button>
+                </div>
+
+                <div class="audio-extra">
+                    <label for="volBar">🔊 Volume</label>
+                    <input type="range" id="volBar" min="0" max="1" step="0.05" value="1" aria-label="Volume">
+                    <label class="check"><input type="checkbox" id="audioLoop"> Ulangi</label>
+                </div>
+                <p class="video-status" id="audioStatus" aria-live="polite"></p>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; <span id="year">2026</span> GreenLeaf. Tugas Project Pemrograman Web 1.</p>
+    </footer>
+
+    <button class="to-top" id="toTop" aria-label="Kembali ke atas">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>
